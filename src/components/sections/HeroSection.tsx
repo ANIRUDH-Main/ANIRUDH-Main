@@ -213,7 +213,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onContactClick }) => {
           </div>
           <div>
             <span className="text-[#85858b] block mb-0.5">Certifications</span>
-            <span className="text-[#ededed] tabular-nums">4 AWS / GCP / IBM</span>
+            <span className="text-[#ededed] tabular-nums">4 AWS &amp; Google Cloud</span>
           </div>
           <div>
             <span className="text-[#85858b] block mb-0.5">Location</span>

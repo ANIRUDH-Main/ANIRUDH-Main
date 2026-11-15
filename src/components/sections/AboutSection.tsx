@@ -53,7 +53,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onContactClick }) =>
             I am a Master of Computer Applications (MCA) candidate at VIPS (GGSIPU) building production-grade software across full-stack applications, data pipelines, and machine learning interfaces.
           </p>
           <p className="text-base text-[#a1a1a6] leading-relaxed">
-            With 4 deployed projects - including a live commercial booking and operations engine on Supabase - and 4 certifications across AWS, Google Cloud, and IBM in Generative AI, I focus on building reliable software that solves tangible operational problems.
+            With 4 deployed projects - including a live commercial booking and operations engine on Supabase - and 4 certifications across AWS and Google Cloud in cloud and AI architecture, I focus on building reliable software that solves tangible operational problems.
           </p>
         </FadeIn>
 

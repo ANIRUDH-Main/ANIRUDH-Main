@@ -270,7 +270,7 @@ export const CERTIFICATIONS = [
   {
     title: 'AWS Academy Graduate - Cloud Foundations',
     issuer: 'Amazon Web Services Training & Certification',
-    date: 'Nov 2024',
+    date: 'Nov 2026',
     badge: 'AWS Academy',
     description: 'Completed AWS Academy Cloud Foundations course covering cloud architecture, core AWS services (compute, storage, networking), security, pricing models, and cloud infrastructure support.',
     credlyUrl: 'https://www.credly.com/badges/c87803b4-85a6-4c94-bfb5-cb808c4c3443',
