@@ -1,86 +1,97 @@
 import React from 'react';
 import { FadeIn } from '../ui/FadeIn';
-import { AnimatedText } from '../ui/AnimatedText';
 import { ContactButton } from '../ui/ContactButton';
+import { Code2, Cpu, Sparkles, Users } from 'lucide-react';
 
 interface AboutSectionProps {
   onContactClick?: () => void;
 }
 
 export const AboutSection: React.FC<AboutSectionProps> = ({ onContactClick }) => {
-  const aboutBio =
-    "MCA candidate with 4 deployed projects including a live commercial full-stack platform and 4 certifications across AWS, Google Cloud, and IBM in Generative AI and Prompt Engineering. From architecting real-time platforms on Supabase to building an AI-powered stock sentiment dashboard and organizing DevFest with the GDG New Delhi core team, I engineer scalable software that solves real-world challenges. Let's build something incredible together!";
+  const highlights = [
+    {
+      icon: <Code2 className="w-5 h-5 text-[#a1a1a6]" />,
+      title: 'Full-Stack Architecture',
+      description: 'Building production platforms with React 19, TypeScript, and Supabase featuring granular Row Level Security and real-time syncing.',
+    },
+    {
+      icon: <Sparkles className="w-5 h-5 text-[#a1a1a6]" />,
+      title: 'Cloud & Generative AI',
+      description: 'Certified across AWS and Google Cloud in cloud architecture, prompt design, Vertex AI, Gemini API integration, and containerized Cloud Run deployments.',
+    },
+    {
+      icon: <Cpu className="w-5 h-5 text-[#a1a1a6]" />,
+      title: 'Data & Telemetry Systems',
+      description: '2nd Place award winner at TechFusion for embedded IoT sensor arrays and real-time classification with sub-50ms latency.',
+    },
+    {
+      icon: <Users className="w-5 h-5 text-[#a1a1a6]" />,
+      title: 'Community Leadership',
+      description: 'Google Developer Groups (GDG) New Delhi core team member organizing DevFest 2026 for the regional developer ecosystem.',
+    },
+  ];
 
   return (
     <section
       id="about"
-      className="relative min-h-screen flex flex-col items-center justify-center bg-[#0C0C0C] px-5 sm:px-8 md:px-10 pt-10 sm:pt-14 pb-20 overflow-hidden"
+      className="bg-[#141415] border-b border-white/[0.08] px-5 sm:px-8 md:px-10 py-20 sm:py-28 relative z-10"
     >
-      {/* 4 Corner 3D Decorative Assets */}
-      {/* Top-Left: Moon icon */}
-      <div className="absolute top-[4%] left-[1%] sm:left-[2%] md:left-[4%] pointer-events-none z-0">
-        <FadeIn delay={0.1} x={-80} y={0} duration={0.9}>
-          <img
-            src="https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/moon_icon.11395d36.png"
-            alt="3D Moon Decor"
-            className="w-[120px] sm:w-[160px] md:w-[210px] select-none opacity-80"
-          />
-        </FadeIn>
-      </div>
-
-      {/* Bottom-Left: 3D Object */}
-      <div className="absolute bottom-[8%] left-[3%] sm:left-[6%] md:left-[10%] pointer-events-none z-0">
-        <FadeIn delay={0.25} x={-80} y={0} duration={0.9}>
-          <img
-            src="https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/p59_1.4659672e.png"
-            alt="3D Shape Decor"
-            className="w-[100px] sm:w-[140px] md:w-[180px] select-none opacity-80"
-          />
-        </FadeIn>
-      </div>
-
-      {/* Top-Right: Lego icon */}
-      <div className="absolute top-[4%] right-[1%] sm:right-[2%] md:right-[4%] pointer-events-none z-0">
-        <FadeIn delay={0.15} x={80} y={0} duration={0.9}>
-          <img
-            src="https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/lego_icon-1.703bb594.png"
-            alt="3D Lego Decor"
-            className="w-[120px] sm:w-[160px] md:w-[210px] select-none opacity-80"
-          />
-        </FadeIn>
-      </div>
-
-      {/* Bottom-Right: 3D Group */}
-      <div className="absolute bottom-[8%] right-[3%] sm:right-[6%] md:right-[10%] pointer-events-none z-0">
-        <FadeIn delay={0.3} x={80} y={0} duration={0.9}>
-          <img
-            src="https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/Group_134-1.2e04f3ce.png"
-            alt="3D Group Decor"
-            className="w-[130px] sm:w-[170px] md:w-[220px] select-none opacity-80"
-          />
-        </FadeIn>
-      </div>
-
-      {/* Center Content */}
-      <div className="relative z-10 flex flex-col items-center text-center max-w-4xl mx-auto">
-        {/* Heading */}
-        <FadeIn delay={0} y={40} className="mb-10 sm:mb-14 md:mb-16">
-          <h2 className="hero-heading font-kanit font-black uppercase leading-none tracking-tight text-[clamp(3rem,12vw,160px)]">
-            About me
+      <div className="max-w-[1400px] mx-auto">
+        {/* Section Header */}
+        <FadeIn delay={0} y={16} className="mb-12 sm:mb-16">
+          <span className="text-xs font-mono uppercase tracking-wider text-[#85858b] block mb-2">
+            Background &amp; Focus
+          </span>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-medium tracking-tight text-[#ededed]">
+            About
           </h2>
         </FadeIn>
 
-        {/* Character-by-Character Scroll-Revealed Paragraph */}
-        <div className="mb-16 sm:mb-20 md:mb-24 px-4">
-          <AnimatedText
-            text={aboutBio}
-            className="text-[#D7E2EA] font-kanit font-medium text-center leading-relaxed max-w-[640px] mx-auto text-[clamp(1rem,2vw,1.35rem)]"
-          />
+        {/* Narrative Biography */}
+        <FadeIn delay={0.1} y={16} className="max-w-4xl mb-16">
+          <p className="text-lg sm:text-xl text-[#ededed] leading-relaxed font-normal mb-4">
+            I am a Master of Computer Applications (MCA) candidate at VIPS (GGSIPU) building production-grade software across full-stack applications, data pipelines, and machine learning interfaces.
+          </p>
+          <p className="text-base text-[#a1a1a6] leading-relaxed">
+            With 4 deployed projects - including a live commercial booking and operations engine on Supabase - and 4 certifications across AWS, Google Cloud, and IBM in Generative AI, I focus on building reliable software that solves tangible operational problems.
+          </p>
+        </FadeIn>
+
+        {/* 4 Pillars Grid */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 mb-12">
+          {highlights.map((item, index) => (
+            <FadeIn
+              key={item.title}
+              delay={0.15 + index * 0.05}
+              y={16}
+              className="p-5 sm:p-6 rounded-xl bg-[#19191b] border border-white/[0.08] hover:border-white/20 transition-colors duration-150 flex flex-col justify-between"
+            >
+              <div>
+                <div className="p-2 w-fit rounded-lg bg-[#232325] border border-white/[0.06] mb-4">
+                  {item.icon}
+                </div>
+                <h3 className="text-base font-medium text-[#ededed] mb-2 tracking-tight">
+                  {item.title}
+                </h3>
+                <p className="text-xs sm:text-sm text-[#a1a1a6] leading-relaxed">
+                  {item.description}
+                </p>
+              </div>
+            </FadeIn>
+          ))}
         </div>
 
-        {/* Contact Button */}
-        <FadeIn delay={0.3} y={30}>
-          <ContactButton label="Contact Me" onClick={onContactClick} />
+        {/* Action Row */}
+        <FadeIn delay={0.3} y={16}>
+          <div className="flex items-center gap-4 pt-4">
+            <ContactButton label="Get in touch" onClick={onContactClick} />
+            <a
+              href="#projects"
+              className="text-sm text-[#a1a1a6] hover:text-[#ededed] transition-colors"
+            >
+              View featured work ↓
+            </a>
+          </div>
         </FadeIn>
       </div>
     </section>

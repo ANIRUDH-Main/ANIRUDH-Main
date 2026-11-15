@@ -26,45 +26,46 @@ export const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose }) =
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             onClick={onClose}
-            className="absolute inset-0 bg-black/80 backdrop-blur-md"
+            className="absolute inset-0 bg-black/70 backdrop-blur-sm"
           />
 
           {/* Modal Card */}
           <motion.div
-            initial={{ opacity: 0, scale: 0.9, y: 20 }}
+            initial={{ opacity: 0, scale: 0.96, y: 12 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
-            exit={{ opacity: 0, scale: 0.9, y: 20 }}
-            transition={{ type: 'spring', damping: 25, stiffness: 300 }}
-            className="relative w-full max-w-lg rounded-[32px] bg-[#121212] border-2 border-[#D7E2EA]/30 p-6 sm:p-8 text-[#D7E2EA] shadow-[0_25px_60px_rgba(0,0,0,0.9)] z-10"
+            exit={{ opacity: 0, scale: 0.96, y: 12 }}
+            transition={{ duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
+            className="relative w-full max-w-md rounded-2xl bg-[#19191b] border border-white/[0.08] p-6 text-[#ededed] shadow-2xl z-10"
           >
             {/* Close Button */}
             <button
               onClick={onClose}
-              className="absolute top-6 right-6 p-2 rounded-full bg-white/5 hover:bg-white/10 text-[#D7E2EA] transition-colors"
+              className="absolute top-5 right-5 p-1.5 rounded-lg bg-[#232325] hover:bg-[#2c2c30] text-[#a1a1a6] hover:text-[#ededed] transition-colors border border-white/[0.06] cursor-pointer"
+              aria-label="Close modal"
             >
-              <X className="w-5 h-5" />
+              <X className="w-4 h-4" />
             </button>
 
-            <span className="text-xs uppercase font-mono tracking-widest text-[#BBCCD7]">
-              Get In Touch
+            <span className="text-xs font-mono uppercase tracking-wider text-[#85858b]">
+              Contact
             </span>
-            <h3 className="font-kanit font-black text-2xl sm:text-3xl uppercase tracking-tight mt-1 mb-2">
-              Contact Anirudh
+            <h3 className="text-xl font-medium tracking-tight mt-1 mb-1 text-[#ededed]">
+              Get in touch
             </h3>
-            <p className="text-sm font-kanit text-[#D7E2EA]/70 mb-6">
-              Feel free to reach out for software engineering roles, collaborations, or tech talks.
+            <p className="text-sm text-[#a1a1a6] mb-5">
+              Available for full-stack and AI engineering roles, collaborations, and technical discussions.
             </p>
 
-            <div className="space-y-3 font-kanit">
+            <div className="space-y-2.5">
               {/* Email */}
-              <div className="flex items-center justify-between p-3.5 rounded-2xl bg-white/5 border border-white/5">
-                <div className="flex items-center gap-3">
-                  <Mail className="w-5 h-5 text-[#BBCCD7]" />
-                  <div>
-                    <span className="text-xs text-[#D7E2EA]/50 block">Email</span>
+              <div className="flex items-center justify-between p-3 rounded-lg bg-[#232325] border border-white/[0.06]">
+                <div className="flex items-center gap-3 min-w-0">
+                  <Mail className="w-4 h-4 text-[#85858b] flex-shrink-0" />
+                  <div className="truncate">
+                    <span className="text-[11px] text-[#85858b] block font-mono">Email</span>
                     <a
                       href="mailto:anirudhkumar2004@gmail.com"
-                      className="text-sm font-medium hover:underline text-[#D7E2EA]"
+                      className="text-sm font-medium hover:underline text-[#ededed] truncate block"
                     >
                       anirudhkumar2004@gmail.com
                     </a>
@@ -72,41 +73,41 @@ export const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose }) =
                 </div>
                 <button
                   onClick={() => copyToClipboard('anirudhkumar2004@gmail.com', 'email')}
-                  className="p-2 rounded-xl hover:bg-white/10 text-xs transition-colors"
+                  className="p-1.5 rounded-md hover:bg-[#2e2e34] text-xs text-[#a1a1a6] hover:text-[#ededed] transition-colors flex-shrink-0 ml-2 cursor-pointer"
                   title="Copy email"
                 >
-                  {copied === 'email' ? <Check className="w-4 h-4 text-emerald-400" /> : <Copy className="w-4 h-4" />}
+                  {copied === 'email' ? <Check className="w-3.5 h-3.5 text-[#4cc38a]" /> : <Copy className="w-3.5 h-3.5" />}
                 </button>
               </div>
 
               {/* Location */}
-              <div className="flex items-center gap-3 p-3.5 rounded-2xl bg-white/5 border border-white/5">
-                <MapPin className="w-5 h-5 text-[#BBCCD7]" />
+              <div className="flex items-center gap-3 p-3 rounded-lg bg-[#232325] border border-white/[0.06]">
+                <MapPin className="w-4 h-4 text-[#85858b] flex-shrink-0" />
                 <div>
-                  <span className="text-xs text-[#D7E2EA]/50 block">Location</span>
-                  <span className="text-sm font-medium text-[#D7E2EA]">New Delhi, India</span>
+                  <span className="text-[11px] text-[#85858b] block font-mono">Location</span>
+                  <span className="text-sm font-medium text-[#ededed]">New Delhi, India</span>
                 </div>
               </div>
             </div>
 
             {/* Social Links */}
-            <div className="flex items-center gap-3 mt-6 pt-4 border-t border-white/10">
+            <div className="flex items-center gap-2.5 mt-5 pt-4 border-t border-white/[0.08]">
               <a
                 href="https://linkedin.com/in/anirudh-chaurasia"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex-1 py-3 px-4 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 flex items-center justify-center gap-2 text-sm font-medium transition-colors"
+                className="flex-1 py-2 px-3 rounded-lg bg-[#232325] hover:bg-[#2b2b2f] border border-white/[0.06] flex items-center justify-center gap-2 text-xs sm:text-sm font-medium text-[#ededed] transition-colors"
               >
-                <Linkedin className="w-4 h-4 text-[#BBCCD7]" />
+                <Linkedin className="w-4 h-4 text-[#a1a1a6]" />
                 <span>LinkedIn</span>
               </a>
               <a
                 href="https://github.com/ANIRUDH-Main"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex-1 py-3 px-4 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 flex items-center justify-center gap-2 text-sm font-medium transition-colors"
+                className="flex-1 py-2 px-3 rounded-lg bg-[#232325] hover:bg-[#2b2b2f] border border-white/[0.06] flex items-center justify-center gap-2 text-xs sm:text-sm font-medium text-[#ededed] transition-colors"
               >
-                <Github className="w-4 h-4 text-[#BBCCD7]" />
+                <Github className="w-4 h-4 text-[#a1a1a6]" />
                 <span>GitHub</span>
               </a>
             </div>

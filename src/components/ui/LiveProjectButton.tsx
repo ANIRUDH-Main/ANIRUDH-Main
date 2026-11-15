@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
+import { ArrowUpRight } from 'lucide-react';
 
 interface LiveProjectButtonProps {
   label?: string;
@@ -9,20 +10,19 @@ interface LiveProjectButtonProps {
 }
 
 export const LiveProjectButton: React.FC<LiveProjectButtonProps> = ({
-  label = 'Live Project',
+  label = 'View project',
   href,
   onClick,
   className = '',
 }) => {
   const content = (
     <motion.button
-      whileHover={{ scale: 1.05 }}
-      whileTap={{ scale: 0.96 }}
+      whileTap={{ scale: 0.98 }}
       onClick={onClick}
-      className={`rounded-full border-2 border-[#D7E2EA] text-[#D7E2EA] font-kanit font-medium uppercase tracking-widest
-        px-8 py-3 sm:px-10 sm:py-3.5 text-sm sm:text-base transition-colors duration-200 hover:bg-[#D7E2EA]/10 cursor-pointer ${className}`}
+      className={`inline-flex items-center gap-1.5 rounded-lg border border-white/[0.08] bg-[#232325] text-[#ededed] font-medium text-xs sm:text-sm px-3.5 py-1.5 transition-colors duration-150 hover:bg-[#2b2b2f] hover:border-white/20 cursor-pointer ${className}`}
     >
-      {label}
+      <span>{label}</span>
+      <ArrowUpRight className="w-3.5 h-3.5 text-[#a1a1a6]" />
     </motion.button>
   );
 

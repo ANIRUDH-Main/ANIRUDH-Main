@@ -159,14 +159,14 @@ export const TECH_STACK_ROW_2: TechCardItem[] = [
     icon: 'Cpu',
   },
   {
-    name: 'IBM Granite',
-    category: 'Enterprise GenAI',
-    highlight: 'IBM SkillsBuild',
-    tagline: 'Foundational generative AI, AI ethics & IBM Risk Atlas governance',
-    accentGradient: 'from-cyan-600/20 via-blue-700/10 to-transparent',
-    glowColor: 'rgba(6, 182, 212, 0.25)',
-    borderColor: 'group-hover:border-cyan-400/50',
-    icon: 'Bot',
+    name: 'AWS Cloud',
+    category: 'Cloud Infrastructure',
+    highlight: 'AWS Academy',
+    tagline: 'Cloud architecture, core AWS services, security, pricing & deployment',
+    accentGradient: 'from-amber-600/20 via-orange-500/10 to-transparent',
+    glowColor: 'rgba(245, 158, 11, 0.25)',
+    borderColor: 'group-hover:border-amber-400/50',
+    icon: 'Cloud',
   },
 ];
 
@@ -186,8 +186,8 @@ export const SERVICES_DATA: ServiceItem[] = [
   {
     number: '03',
     name: 'Prompt Design & Multimodal AI',
-    description: 'Formulating few-shot, chain-of-thought, image analysis, and multimodal prompts in Vertex AI and IBM Granite to optimize foundation model outputs for enterprise use cases.',
-    tags: ['Few-Shot', 'Chain-of-Thought', 'Multimodal', 'Vertex AI', 'AWS & IBM Certified'],
+    description: 'Formulating few-shot, chain-of-thought, image analysis, and multimodal prompts in Vertex AI and foundation models to optimize AI outputs for enterprise use cases.',
+    tags: ['Few-Shot', 'Chain-of-Thought', 'Multimodal', 'Vertex AI', 'AWS & GCP Certified'],
   },
   {
     number: '04',
@@ -230,7 +230,7 @@ export const PROJECTS_DATA: ProjectItem[] = [
     githubUrl: 'https://github.com/ANIRUDH-Main/Stock-Intelligence',
     bullets: [
       'Built the interactive Streamlit dashboard for a 5-stage AI stock-analysis pipeline, rendering sentiment gauges, ML price predictions, and AI-generated analyst narratives for tickers detected across 20 financial subreddits.',
-      "Owned the presentation layer of the pipeline — consuming pre-generated outputs from the team's Reddit scraper, VADER/spaCy sentiment and ticker-detection stage, and 5-model ML prediction stage (XGBoost, Random Forest, Gradient Boosting, Ridge, SVR) — and rendering them into a clear, interactive Plotly-based interface.",
+      "Owned the presentation layer of the pipeline - consuming pre-generated outputs from the team's Reddit scraper, VADER/spaCy sentiment and ticker-detection stage, and 5-model ML prediction stage (XGBoost, Random Forest, Gradient Boosting, Ridge, SVR) - and rendering them into a clear, interactive Plotly-based interface.",
       'Designed the dashboard to run independently of the upstream pipeline, reading from pre-generated JSON so it launches instantly without re-running scraping or model training.',
     ],
   },
@@ -238,9 +238,9 @@ export const PROJECTS_DATA: ProjectItem[] = [
     id: 'smart-parking',
     number: '03',
     name: 'Real-Time Smart Parking System',
-    category: 'Award-Winning IoT / 2nd Place',
+    category: 'Hardware IoT · TechFusion 2nd Place',
     description: 'Awarded 2nd Place at TechFusion for an Arduino-based occupancy detection system using 4 ultrasonic sensors, processing real-time distance data to classify parking slot states with <50ms detection latency and embedded C sensor fusion logic.',
-    metrics: ['🏆 2nd Place TechFusion', '<50ms Latency', 'Multi-Node Sensor Fusion', 'Cash Prize Winner'],
+    metrics: ['2nd Place TechFusion', '<50ms Latency', 'Multi-Node Sensor Fusion', 'Cash Prize Winner'],
     stack: ['Arduino', 'Ultrasonic Sensors', 'Embedded C', 'IoT', 'Real-Time Data Processing'],
     liveUrl: 'https://www.linkedin.com/feed/update/urn:li:activity:7347155248789999616/',
     images: {
@@ -268,12 +268,12 @@ export const PROJECTS_DATA: ProjectItem[] = [
 
 export const CERTIFICATIONS = [
   {
-    title: 'Getting Started with Generative AI',
-    issuer: 'IBM SkillsBuild',
-    date: 'Jun 2026',
-    badge: 'IBM SkillsBuild',
-    description: 'Built understanding of foundational generative AI concepts, AI ethics, and risk identification via the IBM Risk Atlas; applied large language models in practical scenarios such as customer service and content creation, with a focus on guiding IBM Granite models effectively.',
-    credlyUrl: 'https://www.credly.com/badges/62bfe1a2-4f41-4936-ba5c-c7f646a44097',
+    title: 'AWS Academy Graduate - Cloud Foundations',
+    issuer: 'Amazon Web Services Training & Certification',
+    date: 'Nov 2024',
+    badge: 'AWS Academy',
+    description: 'Completed AWS Academy Cloud Foundations course covering cloud architecture, core AWS services (compute, storage, networking), security, pricing models, and cloud infrastructure support.',
+    credlyUrl: 'https://www.credly.com/badges/c87803b4-85a6-4c94-bfb5-cb808c4c3443',
   },
   {
     title: 'Develop GenAI Apps with Gemini and Streamlit',
@@ -296,7 +296,7 @@ export const CERTIFICATIONS = [
     issuer: 'AWS Training & Certification',
     date: 'May 2024',
     badge: 'AWS Certified',
-    description: 'Studied and applied prompt engineering techniques — few-shot learning, chain-of-thought, instruction tuning, and role prompting — for interacting with Foundation Models.',
+    description: 'Studied and applied prompt engineering techniques - few-shot learning, chain-of-thought, instruction tuning, and role prompting - for interacting with Foundation Models.',
   },
 ];
 
@@ -326,6 +326,6 @@ export const LEADERSHIP = [
     role: 'Event Planning Lead',
     organization: 'Marketing Maestros Club, IINTM',
     period: 'Feb 2024 - Jun 2025',
-    description: 'Planned and executed 5+ college events for 200+ attendees; led cross-functional teams of 8-10 volunteers across logistics, marketing, and content — strengthening communication and project management skills.',
+    description: 'Planned and executed 5+ college events for 200+ attendees; led cross-functional teams of 8-10 volunteers across logistics, marketing, and content - strengthening communication and project management skills.',
   },
 ];

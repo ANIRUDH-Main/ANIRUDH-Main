@@ -13,9 +13,9 @@ html {
 }
 
 html, body, #root {
-  background-color: #0C0C0C;
-  color: #D7E2EA;
-  font-family: 'Kanit', sans-serif;
+  background-color: #141415;
+  color: #ededed;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
   overflow-x: clip;
   min-height: 100vh;
 }
@@ -24,13 +24,11 @@ section[id] {
   scroll-margin-top: 2rem;
 }
 
-/* Custom Hero Heading Gradient */
+/* Solid section headings replacing previous gradient */
 .hero-heading {
-  color: #BBCCD7;
-  background: linear-gradient(180deg, #646973 0%, #BBCCD7 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: #ededed;
+  background: none;
+  -webkit-text-fill-color: initial;
 }
 
 /* Custom subtle scrollbar */
@@ -38,12 +36,12 @@ section[id] {
   width: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: #0C0C0C;
+  background: #141415;
 }
 ::-webkit-scrollbar-thumb {
-  background: #2a2e35;
+  background: #232325;
   border-radius: 9999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #404652;
+  background: #323236;
 }

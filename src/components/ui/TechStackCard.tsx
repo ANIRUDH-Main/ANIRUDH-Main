@@ -20,60 +20,52 @@ interface TechStackCardProps {
 }
 
 const iconMap: Record<string, React.ReactNode> = {
-  Atom: <Boxes className="w-6 h-6 text-cyan-400" />,
-  Workflow: <Workflow className="w-6 h-6 text-emerald-400" />,
-  Cloud: <Cloud className="w-6 h-6 text-amber-400" />,
-  FileCode: <FileCode className="w-6 h-6 text-blue-400" />,
-  Database: <Database className="w-6 h-6 text-green-400" />,
-  Terminal: <Terminal className="w-6 h-6 text-yellow-400" />,
-  Sparkles: <Sparkles className="w-6 h-6 text-purple-400" />,
-  Bot: <Bot className="w-6 h-6 text-orange-400" />,
-  Server: <Server className="w-6 h-6 text-sky-400" />,
-  Layers: <Layers className="w-6 h-6 text-teal-400" />,
-  Cpu: <Cpu className="w-6 h-6 text-rose-400" />,
-  Brain: <Brain className="w-6 h-6 text-violet-400" />,
+  Atom: <Boxes className="w-5 h-5 text-[#a1a1a6]" />,
+  Workflow: <Workflow className="w-5 h-5 text-[#a1a1a6]" />,
+  Cloud: <Cloud className="w-5 h-5 text-[#a1a1a6]" />,
+  FileCode: <FileCode className="w-5 h-5 text-[#a1a1a6]" />,
+  Database: <Database className="w-5 h-5 text-[#a1a1a6]" />,
+  Terminal: <Terminal className="w-5 h-5 text-[#a1a1a6]" />,
+  Sparkles: <Sparkles className="w-5 h-5 text-[#a1a1a6]" />,
+  Bot: <Bot className="w-5 h-5 text-[#a1a1a6]" />,
+  Server: <Server className="w-5 h-5 text-[#a1a1a6]" />,
+  Layers: <Layers className="w-5 h-5 text-[#a1a1a6]" />,
+  Cpu: <Cpu className="w-5 h-5 text-[#a1a1a6]" />,
+  Brain: <Brain className="w-5 h-5 text-[#a1a1a6]" />,
 };
 
 export const TechStackCard: React.FC<TechStackCardProps> = ({ tech }) => {
-  const icon = iconMap[tech.icon] || <Boxes className="w-6 h-6 text-white" />;
+  const icon = iconMap[tech.icon] || <Boxes className="w-5 h-5 text-[#a1a1a6]" />;
 
   return (
-    <div
-      className={`w-[320px] sm:w-[380px] md:w-[420px] h-[210px] sm:h-[240px] md:h-[270px] flex-shrink-0 rounded-2xl p-6 sm:p-7 md:p-8
-        bg-[#131417] border border-white/10 hover:border-white/25 transition-all duration-300 relative overflow-hidden group select-none flex flex-col justify-between`}
-    >
-      {/* Ambient background glow */}
-      <div
-        className={`absolute -top-12 -right-12 w-44 h-44 rounded-full bg-gradient-to-br ${tech.accentGradient} blur-2xl opacity-50 group-hover:opacity-80 transition-opacity duration-500 pointer-events-none`}
-      />
-
-      {/* Top Header: Category & Tech Icon */}
-      <div className="flex items-center justify-between z-10">
-        <span className="text-[11px] sm:text-xs font-mono uppercase tracking-widest text-[#D7E2EA]/60 font-medium">
+    <div className="w-[300px] sm:w-[340px] h-[170px] sm:h-[190px] flex-shrink-0 rounded-xl p-5 bg-[#19191b] border border-white/[0.08] hover:border-white/20 hover:bg-[#1d1d20] transition-colors duration-150 select-none flex flex-col justify-between">
+      {/* Top Header: Category & Icon */}
+      <div className="flex items-center justify-between">
+        <span className="text-[11px] font-mono text-[#85858b]">
           {tech.category}
         </span>
-        <div className="p-2 rounded-xl bg-white/5 border border-white/5 group-hover:scale-110 transition-transform duration-300">
+        <div className="p-1.5 rounded-md bg-[#232325] border border-white/[0.06]">
           {icon}
         </div>
       </div>
 
-      {/* Center: Major Tech Stack Written Bold in the Center */}
-      <div className="flex flex-col items-center justify-center my-auto text-center z-10 py-1">
-        <h3 className="font-kanit font-black uppercase tracking-tight text-2xl sm:text-3xl md:text-[2.2rem] text-[#D7E2EA] group-hover:text-white transition-colors duration-300 leading-tight">
+      {/* Center: Tech Name & Tagline */}
+      <div className="my-auto py-1">
+        <h3 className="font-medium text-lg sm:text-xl text-[#ededed] tracking-tight">
           {tech.name}
         </h3>
-        <p className="mt-1 text-xs sm:text-[13px] text-[#D7E2EA]/60 font-kanit font-light max-w-[280px] line-clamp-1">
+        <p className="mt-1 text-xs text-[#a1a1a6] line-clamp-2 leading-relaxed">
           {tech.tagline}
         </p>
       </div>
 
-      {/* Bottom Footer: Feature Tag & Metric */}
-      <div className="flex items-center justify-between z-10 pt-2 border-t border-white/5 text-[11px] font-mono">
-        <span className="text-[#BBCCD7] px-2.5 py-0.5 rounded-full bg-white/5 border border-white/5">
+      {/* Bottom Footer: Highlight Badge */}
+      <div className="pt-2 border-t border-white/[0.06] flex items-center justify-between text-[11px] font-mono">
+        <span className="text-[#a1a1a6] px-2 py-0.5 rounded bg-[#232325] border border-white/[0.06]">
           {tech.highlight}
         </span>
-        <span className="text-[#D7E2EA]/40 uppercase tracking-widest">
-          Production Ready
+        <span className="text-[#85858b]">
+          Production
         </span>
       </div>
     </div>

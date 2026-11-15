@@ -4,7 +4,7 @@
 
 I'm a Computer Applications student interested in **software, data, and emerging technologies**.
 
-I enjoy exploring how technology can be used to solve practical problems — from building applications and working with data to experimenting with AI-driven solutions.
+I enjoy exploring how technology can be used to solve practical problems - from building applications and working with data to experimenting with AI-driven solutions.
 
 ---
 
