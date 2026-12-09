@@ -1,60 +1,42 @@
-# Hi, I'm Anirudh 👋
+# Anirudh Chaurasia
 
-### Master's of Computer Applications Student · Technology Enthusiast
+Full-stack and AI engineer based in New Delhi. MCA candidate at VIPS (GGSIPU, 2025–2027) and Core Team member at Google Developer Groups (GDG) New Delhi.
 
-I'm a Computer Applications student interested in **software, data, and emerging technologies**.
-
-I enjoy exploring how technology can be used to solve practical problems - from building applications and working with data to experimenting with AI-driven solutions.
+[Portfolio](https://anirudh-zeta.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/anirudh-chaurasia/) · [Resume](https://drive.google.com/file/d/1pgNGEf88sqcnuLtn9Z3pZujtacmjjKC-) · [Credly](https://www.credly.com/users/anirudh-chaurasia.8ea20f75/badges/credly) · [Email](mailto:anirudhkumar2004@gmail.com)
 
 ---
 
-## 🧑‍💻 About Me
+## Selected Work
 
-* 🎓 Computer Applications background
-* 💻 Interested in software development and technology
-* 📊 Exploring data, analytics, and data-driven applications
-* 🤖 Interested in AI and machine learning
-* 🛠️ I enjoy building projects and learning through hands-on experimentation
-* 🌱 Always exploring new tools, technologies, and ideas
+1. **[THC Booking & Operations Platform](https://traphouseclub.vercel.app)** — Commercial booking and operations system built with React 19, TypeScript, Tailwind CSS, Radix UI, and Supabase. Implements PostgreSQL Row Level Security (RLS), real-time Fast Pass reservations with algorithmic tiered pricing, a passwordless staff portal, and automated WhatsApp CRM dispatch.
+2. **[Stock Intelligence & Social Sentiment Dashboard](https://github.com/ANIRUDH-Main/Stock-Intelligence)** — Interactive Streamlit and Plotly dashboard for a 5-stage stock-analysis pipeline spanning 20 financial subreddits, VADER/spaCy sentiment and ticker extraction, CrewAI + Ollama narratives, and a 5-model ML ensemble (XGBoost, Random Forest, Gradient Boosting, Ridge, SVR).
+3. **[Real-Time Smart Parking System](https://www.linkedin.com/feed/update/urn:li:activity:7347155248789999616/)** — Arduino occupancy detection system using 4 ultrasonic sensors and embedded C sensor fusion with <50ms slot-classification latency. Awarded 2nd Place at TechFusion.
+4. **[College Society Website](https://marketing-maestros.vercel.app)** — Dual-themed (light/dark) site for Marketing Maestros Club (IINTM) serving 100+ members with sub-2s page loads and Vercel CI/CD.
 
 ---
 
-## 🧰 Technologies & Tools
+## Technical Stack & Certifications
 
-### Languages 
-
-`C++` · `Python` · `JavaScript` · `SQL`
-
-### Development
-
-`HTML` · `CSS` · `JavaScript`
-
-### Data & AI
-
-`Python` · `Pandas` · `NumPy` · `Scikit-learn`
-
-### Tools
-
-`Git` · `GitHub` · `VS Code`
+- **Web & Backend:** TypeScript, React, Tailwind CSS, Vite, Supabase, PostgreSQL (RLS)
+- **AI & Data:** Python, Gemini API, Vertex AI, Streamlit, Pandas, NumPy, scikit-learn, XGBoost
+- **Cloud & Embedded:** Docker, Google Cloud Run, AWS Cloud Foundations, Arduino / Embedded C
+- **Certifications:**
+  - AWS Academy Graduate – Cloud Foundations (Nov 2026)
+  - Develop GenAI Apps with Gemini and Streamlit — Google Cloud Skill Badge (May 2024)
+  - Prompt Design in Vertex AI — Google Cloud Skill Badge (May 2024)
+  - Foundations of Prompt Engineering — AWS Training & Certification (May 2024)
 
 ---
 
-## 💡 Areas of Interest
+## About This Repository
 
-`Software Development` · `Data Analytics` · `Artificial Intelligence` · `Machine Learning` · `Web Technologies` · `Data-driven Applications`
+This repository powers both my GitHub profile README and my portfolio site at [anirudh-zeta.vercel.app](https://anirudh-zeta.vercel.app/).
 
----
+**App stack:** React 18, TypeScript, Vite, Tailwind CSS, Framer Motion, GSAP, Lucide Icons, Vercel Analytics.
 
-## 📌 What You'll Find Here
-
-This profile is a collection of projects, experiments, and things I've built while exploring different areas of technology.
-
-I'm interested in **understanding how things work, building practical solutions, and continuously expanding my technical toolkit.**
-
----
-
-## 🔗 Connect
-
-[![GitHub](https://img.shields.io/badge/GitHub-ANIRUDH--Main-181717?style=for-the-badge\&logo=github)](https://github.com/ANIRUDH-Main)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Anirudh%20Chaurasia-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anirudh-chaurasia/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Anirudh%20Chaurasia-0F766E?style=for-the-badge&logo=vercel&logoColor=white)](https://anirudh-zeta.vercel.app/)
+```bash
+npm install
+npm run dev      # Start local dev server
+npm run build    # Type-check (tsc) and build production bundle
+npm run preview  # Preview production build locally
+```
